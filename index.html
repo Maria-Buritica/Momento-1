@@ -36,6 +36,7 @@
                     <td><img src="img/scary.jpg" alt="Scary Movie" width="258px"></td>
                     <td><img src="img/project_x.jpg" alt="Project X Movie" width="275px"></td>
                 </tr>
+
                 <tr>
                     <td><img src="img/novia.jpg" alt="El cadáver de la novia" width="300px"></td>
                     <td><img src="img/amelie.jpg" alt="Amélie película animada" width="300px"></td>
@@ -46,6 +47,7 @@
             </div>
             <hr>
         </section>
+
         <section id="horario">
             <h2 style="font-size: 58px; text-align: center;color: #FFD700; font-family: Arial, Helvetica, sans-serif;">Horario</h2>
             <table style="background-color: #B80F0F; width: 90%; border: 3px solid #FFD700; color: white; font-family: sans-serif; text-align: center; border-collapse: collapse;">
@@ -55,30 +57,35 @@
                     <th style="border: #FFD700 3px solid; border-collapse: collapse;">Horario</th>
                     <th style="border: #FFD700 3px solid; border-collapse: collapse;">Precio</th>
                 </tr>
+
                 <tr>
                     <td style="border: #FFD700 3px solid; border-collapse: collapse;">White Chicks</td>
                     <td style="border: #FFD700 3px solid; border-collapse: collapse;">Comedia</td>
                     <td style="border: #FFD700 3px solid; border-collapse: collapse;">3:10 p.m.</td>
                     <td style="border: #FFD700 3px solid; border-collapse: collapse;">$8.000</td>
                 </tr>
+
                 <tr>
                     <td style="border: #FFD700 3px solid; border-collapse: collapse;">Amélie</td>
                     <td style="border: #FFD700 3px solid; border-collapse: collapse;">Animación</td>
                     <td style="border: #FFD700 3px solid; border-collapse: collapse;">3:25 p.m.</td>
                     <td style="border: #FFD700 3px solid; border-collapse: collapse;">$14.000</td>
                 </tr>
+
                 <tr>
                         <td style="border: #FFD700 3px solid; border-collapse: collapse;">Pinocho</td>
                         <td style="border: #FFD700 3px solid; border-collapse: collapse;">Aventura</td>
                         <td style="border: #FFD700 3px solid; border-collapse: collapse;">4:22 p.m.</td>
                         <td style="border: #FFD700 3px solid; border-collapse: collapse;">$15.000</td>
                 </tr>
+
                 <tr>
                         <td style="border: #FFD700 3px solid; border-collapse: collapse;">La Odisea</td>
                         <td style="border: #FFD700 3px solid; border-collapse: collapse;">Aventura</td>
                         <td style="border: #FFD700 3px solid; border-collapse: collapse;">4:38 p.m.</td>
                         <td style="border: #FFD700 3px solid; border-collapse: collapse;">$13.000</td>
                 </tr>
+
                 <tr>
                         <td style="border: #FFD700 3px solid; border-collapse: collapse;">Scream</td>
                         <td style="border: #FFD700 3px solid; border-collapse: collapse;">Terror</td>
@@ -88,6 +95,7 @@
             </table>
             <hr>
         </section>
+
         <section id="trailer">
             <div style="text-align: center;">
                 <h2 style="font-size: 58px; text-align: center;color: #FFD700; font-family: Arial, Helvetica, sans-serif;">Trailer</h2>
@@ -102,11 +110,53 @@
             </table>
              </div>
         </section>
+
         <section id="tiquetes">
             <h2 style="font-size: 58px; text-align: center;color: #FFD700; font-family: Arial, Helvetica, sans-serif;">Tiquetes</h2>
-            <img src="https//:via.placeholder.com/300x250" alt="Sala de cine">
+            <div class="container" style="color: white;text-align: center; font-size: 20px;font-family: Arial, Helvetica, sans-serif;">
+                <form class="form">
+                    <h3>Compra tus tiquetes</h3>
+                    <p>Escoge la película que deseas ver y tu asiento</p><br>
+                    <label for="nombre">Escribe tu nombre completo</label>
+                    <input type="text" id="nombre" class="box"><br>
+
+                    <label for="titulo">Escribe el título de la película</label>
+                    <select id="pelicula" name="pelicula">
+                        <option>White Chicks</option>
+                        <option>Amélie</option>
+                        <option>Pinocho</option>
+                        <option>La Odisea</option>
+                        <option>Scream</option>
+                    </select><br>
+
+                    <label for="correo">Escribe tu correo</label>
+                    <input type="email" id="correo" class="box"><br>
+
+                    <label for="cantidad">Cantidad de Tickets</label>
+                    <input type="number" id="cantidad" name="cantidad" placeholder="Ej:2"><br>
+
+                    <label for="edad">Edad del comprador</label>
+                    <input type="number" id="edad" name="edad"><br>
+
+                    <div class="asiento">
+                        <img src="https//:via.placeholder.com/300x250" alt="Sala con asientos de cine">
+                    </div><br>
+
+                    <input type="submit" value="Procesar compra" class="submit">
+                </form>
+            </div>
         </section>
-        <section id="contacto"></section>
+
+        <section id="contacto">
+            <h2 style="font-size: 58px; text-align: center;color: #FFD700; font-family: Arial, Helvetica, sans-serif;">Contacto</h2>
+            <ul style="color: white;text-align: center; font-size: 20px;font-family: Arial, Helvetica, sans-serif;">
+                <li>Teléfono: 6045678900</li>
+                <li><a href="mailto:cinemax@cesde.com">Escribenos por email</a></li>
+                <li><a href="https://web.whatsapp.com/" target="_blank">Escribenos a nuestro WhatsApp</a></li>
+                <li><a href="https://www.cinecolombia.com/">Nuestro aliado</a></li>
+            </ul>
+        </section>
+
         <section id="teatro">
             <h2 style="font-size: 58px; text-align: center;color: #FFD700; font-family: Arial, Helvetica, sans-serif;">Teatro</h2>
             <div style="text-align: center;">
